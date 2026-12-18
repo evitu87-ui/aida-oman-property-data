@@ -1,0 +1,39 @@
+project_slug,project,layout,bedrooms,size_sqm_min,size_sqm_max,price_from_usd,url
+aida-oceana-villas,Aida Oceana Villas,Amour Sans Détour · furnished attached villa,3 BR,91.0,92.0,327000,https://aida-oceana.com/aida-oceana-villas/
+aida-oceana-villas,Aida Oceana Villas,Halo Villas · duplex townhouse,2 BR,107.0,110.0,391929,https://aida-oceana.com/aida-oceana-villas/
+aida-oceana-villas,Aida Oceana Villas,Coastal Investment Villas,3 BR,125.0,159.0,461787,https://aida-oceana.com/aida-oceana-villas/
+aida-oceana-villas,Aida Oceana Villas,Rizz Villas,3 BR,125.0,125.0,462900,https://aida-oceana.com/aida-oceana-villas/
+aida-oceana-villas,Aida Oceana Villas,Sunrise Haven · on the golf course,3 BR,125.0,159.0,481688,https://aida-oceana.com/aida-oceana-villas/
+aida-oceana-villas,Aida Oceana Villas,Trump Cliff Villas · furnished,3 BR,128.0,166.0,1007363,https://aida-oceana.com/aida-oceana-villas/
+aida-oceana-villas,Aida Oceana Villas,Fairway Villas · on the golf course,4–5 BR,288.0,388.0,1277374,https://aida-oceana.com/aida-oceana-villas/
+aida-oceana-villas,Aida Oceana Villas,Trump Golf Villas,5 BR,386.0,386.0,2042000,https://aida-oceana.com/aida-oceana-villas/
+aida-oceana-villas,Aida Oceana Villas,"Azure Villas × Fendi Casa · cliffside, furnished",4–5 BR,334.0,407.0,2964000,https://aida-oceana.com/aida-oceana-villas/
+amour-sans-detour-villas,Amour Sans Détour Villas,3-Bedroom Villa · Type A (V-10E),3 BR,91.0,92.0,327000,https://aida-oceana.com/amour-sans-detour-villas/
+azure-villas-fendi-casa,Azure Villas × Fendi Casa,4-Bedroom Villa · Type 1B (V-33G),4 BR,3.601,334.0,2964000,https://aida-oceana.com/azure-villas-fendi-casa/
+azure-villas-fendi-casa,Azure Villas × Fendi Casa,5-Bedroom Villa · Type 1A (V-41G),5 BR,4.38,407.0,3250000,https://aida-oceana.com/azure-villas-fendi-casa/
+coastal-investment-villas,Coastal Investment Villas,3-Bedroom Villa · Type 1,3 BR,1.345,125.0,461787,https://aida-oceana.com/coastal-investment-villas/
+coastal-investment-villas,Coastal Investment Villas,3-Bedroom Villa · Type 2,3 BR,1.71,159.0,,https://aida-oceana.com/coastal-investment-villas/
+fairway-villas,Fairway Villas,Villa · Type 1,4 BR,3.1,288.0,1277374,https://aida-oceana.com/fairway-villas/
+fairway-villas,Fairway Villas,Villa · Type 2,5 BR,4.176,388.0,,https://aida-oceana.com/fairway-villas/
+halo-villas,Halo Villas,2-Bedroom Duplex Townhouse,2 BR,107.0,110.0,391929,https://aida-oceana.com/halo-villas/
+marriott-golf-residences,Marriott Residences,1-bedroom apartment · Type A · floors 1–8,1 BR,68.0,89.0,382486,https://aida-oceana.com/marriott-golf-residences/
+marriott-golf-residences,Marriott Residences,2-bedroom apartment · Type A · floors 1–8,2 BR,93.0,133.0,535028,https://aida-oceana.com/marriott-golf-residences/
+marriott-golf-residences,Marriott Residences,3-bedroom apartment · Type A · floor 9,3 BR,194.0,194.0,1015430,https://aida-oceana.com/marriott-golf-residences/
+nickelodeon-residences,Nickelodeon Residences,1-Bedroom Apartment · Type A,1 BR,41.0,67.0,215700,https://aida-oceana.com/nickelodeon-residences/
+nickelodeon-residences,Nickelodeon Residences,1-Bedroom Apartment · Type B,1 BR,41.0,67.0,,https://aida-oceana.com/nickelodeon-residences/
+nickelodeon-residences,Nickelodeon Residences,2-Bedroom Apartment · Type A,2 BR,67.0,122.0,,https://aida-oceana.com/nickelodeon-residences/
+nickelodeon-residences,Nickelodeon Residences,2-Bedroom Apartment · Type B,2 BR,67.0,122.0,,https://aida-oceana.com/nickelodeon-residences/
+nickelodeon-residences,Nickelodeon Residences,3-Bedroom Apartment,3 BR,154.0,154.0,,https://aida-oceana.com/nickelodeon-residences/
+rizz-villas,Rizz Villas,3-Bedroom Villa,3 BR,1.345,125.0,462900,https://aida-oceana.com/rizz-villas/
+sunrise-haven,Sunrise Haven Luxury Villas,3-Bedroom Villa · Type 1,3 BR,1.345,125.0,481688,https://aida-oceana.com/sunrise-haven/
+sunrise-haven,Sunrise Haven Luxury Villas,3-Bedroom Villa · Type 2,3 BR,1.71,159.0,,https://aida-oceana.com/sunrise-haven/
+the-great-escape-2,The Great Escape 2,1-Bedroom Apartment,1 BR,62.0,90.0,274248,https://aida-oceana.com/the-great-escape-2/
+the-great-escape-2,The Great Escape 2,2-Bedroom Apartment,2 BR,92.0,133.0,381550,https://aida-oceana.com/the-great-escape-2/
+the-great-escape-2,The Great Escape 2,3-Bedroom Apartment,3 BR,169.0,169.0,669903,https://aida-oceana.com/the-great-escape-2/
+trump-cliff-villas,Trump Cliff Villas,3-Bedroom Villa · Type B,3 BR,129.0,129.0,1007363,https://aida-oceana.com/trump-cliff-villas/
+trump-cliff-villas,Trump Cliff Villas,3-Bedroom Villa · Type A,3 BR,166.0,166.0,,https://aida-oceana.com/trump-cliff-villas/
+trump-golf-villas,Trump Golf Villas,Villa A,5 BR,4.158,386.0,2042000,https://aida-oceana.com/trump-golf-villas/
+trump-hotel,Trump International Hotel,Standard · Sea & Valley view,1 BR,43.0,43.0,348109,https://aida-oceana.com/trump-hotel/
+trump-hotel,Trump International Hotel,Standard Connected · Sea & Valley view,1 BR,43.0,43.0,,https://aida-oceana.com/trump-hotel/
+trump-hotel,Trump International Hotel,Junior Suite · Sea & Valley view,1 BR,95.0,95.0,,https://aida-oceana.com/trump-hotel/
+trump-hotel,Trump International Hotel,Suite · Sea & Valley view,1 BR,138.0,138.0,,https://aida-oceana.com/trump-hotel/

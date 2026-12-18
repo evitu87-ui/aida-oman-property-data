@@ -1,0 +1,21 @@
+# AIDA Oceana — open data
+
+> AIDA Oman: villas and apartments, prices and layouts. Catalogue of projects with starting prices, layouts, and previews of every article and page of aida-oceana.com. Licence CC BY 4.0, credit AIDA Oceana with a link to https://aida-oceana.com/.
+
+## Data
+- [projects.csv](https://raw.githubusercontent.com/evitu87-ui/aida-oman-property-data/main/data/projects.csv): Catalogue of homes in the AIDA community, Muscat on aida-oceana.com: developer, community, type, bedrooms, starting price, handover, payment plan
+- [layouts.csv](https://raw.githubusercontent.com/evitu87-ui/aida-oman-property-data/main/data/layouts.csv): Layouts by project: bedrooms, floor area in square metres, starting price where published
+
+## Web pages
+- [Projects](https://evitu87-ui.github.io/aida-oman-property-data/projects/): 14 pages
+- [Articles and guides](https://evitu87-ui.github.io/aida-oman-property-data/articles/): 170 pages
+- [Site pages](https://evitu87-ui.github.io/aida-oman-property-data/pages/): 13 pages
+- [Проекты](https://evitu87-ui.github.io/aida-oman-property-data/ru/projects/): 14 pages
+- [Статьи и гайды](https://evitu87-ui.github.io/aida-oman-property-data/ru/articles/): 169 pages
+- [Страницы сайта](https://evitu87-ui.github.io/aida-oman-property-data/ru/pages/): 14 pages
+- [Atom feed of the latest articles](https://evitu87-ui.github.io/aida-oman-property-data/feed.xml)
+- [Sitemap](https://evitu87-ui.github.io/aida-oman-property-data/sitemap.xml)
+
+## Source site
+- [AIDA Oceana](https://aida-oceana.com/)
+- [AIDA Oceana (Russian)](https://aida-oceana.com/ru/)

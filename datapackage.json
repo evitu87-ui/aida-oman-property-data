@@ -1,0 +1,111 @@
+{
+ "name": "aida-oman-property-data",
+ "title": "AIDA Oman: villas and apartments, prices and layouts",
+ "homepage": "https://aida-oceana.com/",
+ "version": "2026-12-18",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "AIDA Oceana",
+   "path": "https://aida-oceana.com/",
+   "role": "publisher"
+  }
+ ],
+ "resources": [
+  {
+   "name": "projects",
+   "path": "data/projects.csv",
+   "format": "csv",
+   "description": "Catalogue of homes in the AIDA community, Muscat on aida-oceana.com: developer, community, type, bedrooms, starting price, handover, payment plan",
+   "schema": {
+    "fields": [
+     {
+      "name": "slug"
+     },
+     {
+      "name": "name"
+     },
+     {
+      "name": "developer"
+     },
+     {
+      "name": "community"
+     },
+     {
+      "name": "property_type"
+     },
+     {
+      "name": "location"
+     },
+     {
+      "name": "bedrooms"
+     },
+     {
+      "name": "price_from_usd"
+     },
+     {
+      "name": "price_from_omr"
+     },
+     {
+      "name": "handover"
+     },
+     {
+      "name": "payment_plan"
+     },
+     {
+      "name": "layouts"
+     },
+     {
+      "name": "updated"
+     },
+     {
+      "name": "url"
+     },
+     {
+      "name": "url_ru"
+     }
+    ]
+   }
+  },
+  {
+   "name": "layouts",
+   "path": "data/layouts.csv",
+   "format": "csv",
+   "description": "Layouts by project: bedrooms, floor area in square metres, starting price where published",
+   "schema": {
+    "fields": [
+     {
+      "name": "project_slug"
+     },
+     {
+      "name": "project"
+     },
+     {
+      "name": "layout"
+     },
+     {
+      "name": "bedrooms"
+     },
+     {
+      "name": "size_sqm_min"
+     },
+     {
+      "name": "size_sqm_max"
+     },
+     {
+      "name": "price_from_usd"
+     },
+     {
+      "name": "url"
+     }
+    ]
+   }
+  }
+ ]
+}
