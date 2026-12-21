@@ -5,7 +5,7 @@ Open data from **[AIDA Oceana](https://aida-oceana.com/)** — homes in the AIDA
 - **Catalogue:** 14 projects (14 with a published starting price, from $215,700 to $2,964,000)
 - **Layouts:** 38 rows with bedrooms, floor area and starting price where published
 - **Article previews:** 170 in English, 169 in Russian — title, date, short description, link. Full texts stay on aida-oceana.com
-- **As of:** 2026-12-18 · **Licence:** [CC BY 4.0](LICENSE) — reuse freely, credit “AIDA Oceana” and link to https://aida-oceana.com/
+- **As of:** 2026-12-21 · **Licence:** [CC BY 4.0](LICENSE) — reuse freely, credit “AIDA Oceana” and link to https://aida-oceana.com/
 
 ## Data files
 
